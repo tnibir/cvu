@@ -1,0 +1,5 @@
+# Never commit personal career data or backups
+careervault-*.json
+*.backup.json
+.DS_Store
+Thumbs.db
